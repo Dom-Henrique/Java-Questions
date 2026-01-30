@@ -1,4 +1,4 @@
-# Hello! How you are?
-I'm Dom Henry (Dom Henrique, in brazilian portuguese), and recently, approaching 06/10/2025 (british date format), i've decided self-learn Java programming language.
+# Prática de lógica de programação - Java
+Hey! Eu sou o Dom Henrique!
 
-In this repository, you'll find a question list resolved by me, availble [here](https://www.w3resource.com/java-exercises/basic/index.php).
+Neste repositório gostaria de compartilhar a resolução dos exercícios disponível [neste site](https://www.w3resource.com/java-exercises/basic/index.php) para o fortalecimento do meu raciocínio lógico com Java.
